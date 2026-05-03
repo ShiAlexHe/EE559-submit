@@ -1,0 +1,12 @@
+feature,description
+brain_frac,Whole-brain volume normalized by intracranial volume (EICV).
+ventricles_frac,Ventricle volume normalized by EICV.
+hippocampus_frac,Left plus right hippocampal volume normalized by EICV.
+inflatven_frac,Left plus right inferior lateral ventricle volume normalized by EICV.
+midtemp_mean,Average middle temporal thickness across hemispheres.
+inftemp_mean,Average inferior temporal thickness across hemispheres.
+fusiform_mean,Average fusiform thickness across hemispheres.
+entorhinal_mean,Average entorhinal thickness across hemispheres.
+age,Approximate age at baseline derived from PTDOB and baseline date.
+sex_binary,"Sex encoded as Female=0, Male=1."
+educ,Years of education from PTDEMOG.

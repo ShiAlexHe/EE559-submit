@@ -1,0 +1,12 @@
+"feature","missing_n","missing_pct"
+"AGE",0,0
+"SEX",0,0
+"sex_binary",0,0
+"CDGLOBAL",2,0.1
+"CDRSB",2,0.1
+"EDUC",2,0.1
+"MMSCORE",2,0.1
+"ADASTT13",16,1
+"FAQTOTAL",18,1.1
+"APOE",214,12.8
+"apoe_e4_count",214,12.8

@@ -1,0 +1,21 @@
+task_name,model_name,params_json,decision_threshold,mae,rmse,r2
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 16, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 10.0, ""posterior_beta"": 1.0}",,2.005726238169855,2.5348131663857054,0.07430236661241785
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 32, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 10.0, ""posterior_beta"": 1.0}",,1.996774254807971,2.551516280939861,0.0620624293723141
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 16, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 10.0, ""posterior_beta"": 5.0}",,2.3134269442082007,2.9484998111272764,-0.2525049573295999
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 16, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 1.0, ""posterior_beta"": 1.0}",,2.3878931153560536,3.049673453552521,-0.3399355932534711
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 16, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 1.0, ""posterior_beta"": 5.0}",,2.459256723338715,3.1466256226142972,-0.4264856080143373
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 32, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 10.0, ""posterior_beta"": 5.0}",,2.689099526313035,3.400704607524324,-0.6661537100627759
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 32, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 1.0, ""posterior_beta"": 1.0}",,2.90425585420242,3.6732578287620488,-0.9439275313637059
+task1_mmse_regression,bayesian_mlp_regressor,"{""feature_l2"": 0.0001, ""hidden_size"": 32, ""learning_rate"": 0.01, ""max_iter"": 1500, ""posterior_alpha"": 1.0, ""posterior_beta"": 5.0}",,3.13027242424424,3.962753022011531,-1.2624097124921718
+task1_mmse_regression,dummy_mean,{},,2.16897628147154,2.6393945158323655,-0.0036582638669184764
+task1_mmse_regression,linear_regression,{},,1.5858944189863053,2.0595190570185693,0.3889047969024605
+task1_mmse_regression,mdn_regressor,"{""hidden_size"": 16, ""l2"": 0.0001, ""learning_rate"": 0.005, ""max_iter"": 2000, ""n_components"": 2}",,1.7082166347227707,2.1828675578354066,0.3135134739740292
+task1_mmse_regression,mdn_regressor,"{""hidden_size"": 16, ""l2"": 0.0001, ""learning_rate"": 0.005, ""max_iter"": 2000, ""n_components"": 3}",,1.7858553949592886,2.278464143911117,0.2520688144034855
+task1_mmse_regression,mlp_regressor,"{""hidden_size"": 16, ""l2"": 0.0001, ""learning_rate"": 0.01, ""max_iter"": 1500}",,2.468618500950419,3.1591284209246933,-0.4378441214818871
+task1_mmse_regression,mlp_regressor,"{""hidden_size"": 16, ""l2"": 0.0001, ""learning_rate"": 0.03, ""max_iter"": 1500}",,2.5833061958962933,3.34333870524116,-0.6104157045106773
+task1_mmse_regression,mlp_regressor,"{""hidden_size"": 32, ""l2"": 0.0001, ""learning_rate"": 0.01, ""max_iter"": 1500}",,3.1628276739518997,4.004379212824947,-1.3101896900030559
+task1_mmse_regression,mlp_regressor,"{""hidden_size"": 32, ""l2"": 0.0001, ""learning_rate"": 0.03, ""max_iter"": 1500}",,3.4157267707315855,4.21907621026742,-1.5645548100964382
+task1_mmse_regression,ridge,"{""alpha"": 100.0}",,1.5934138355444625,2.0518512424564483,0.39344667465216676
+task1_mmse_regression,ridge,"{""alpha"": 10.0}",,1.5855815567007243,2.0575087663649474,0.3900971912274084
+task1_mmse_regression,ridge,"{""alpha"": 1.0}",,1.5858576902053163,2.059300606151872,0.38903442638707475
+task1_mmse_regression,ridge,"{""alpha"": 0.1}",,1.5858908580424524,2.0594970323154187,0.38891786705923537

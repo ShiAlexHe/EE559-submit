@@ -1,0 +1,4 @@
+task_name,n_rows,distribution
+task1_mmse_regression,756,"{'MCI': 366, 'CN': 219, 'AD': 171}"
+task2_cn_vs_ad,391,"{'CN': 219, 'AD': 172}"
+task3_mci_conversion,306,"{0: 205, 1: 101}"

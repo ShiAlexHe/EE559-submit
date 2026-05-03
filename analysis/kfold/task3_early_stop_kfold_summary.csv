@@ -1,0 +1,3 @@
+variant,n_folds,test_accuracy_mean,test_balanced_accuracy_mean,test_f1_mean,test_roc_auc_mean,test_pr_auc_mean,train_balanced_accuracy_mean,train_test_ba_gap_mean,stop_step_mean,delta_ba_vs_baseline_mean,delta_ba_vs_baseline_ci95_low,delta_ba_vs_baseline_ci95_high,delta_roc_vs_baseline_mean,improved_folds_by_ba
+baseline_full_training,5,0.6796404019037545,0.6520441347270616,0.5304264994477761,0.6544715447154472,0.5339896609706066,1.0,0.3479558652729384,2000.0,0.0,0.0,0.0,0.0,0
+early_stop_no_restore,5,0.6303543098889477,0.6222473867595818,0.514808716178641,0.6483275261324042,0.5289445643161901,0.9878048780487806,0.3655574912891986,350.0,-0.02979674796747971,-0.04495727281490114,-0.014636223120058276,-0.00614401858304302,0

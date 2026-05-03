@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Restricted ADNI source data
+ADNIMERGE2/
+
+# Course drafts not intended for upload
+EE559_Project_Proposal*
+EE559_FP_midreport.pdf
+
+# Legacy output bundle with participant-level exports
+analysis_outputs/final_project/
+
+# Participant-level derived tables from exploratory analysis
+analysis_outputs/adni_cn_ad_baseline_core.csv
+analysis_outputs/adni_cn_ad_baseline_core_complete_case_no_apoe.csv
+analysis_outputs/adni_cn_ad_baseline_core_complete_case_with_apoe.csv
+
+# Participant-level derived tables from the NumPy pipeline
+analysis_outputs/final_project_numpy/*_dataset.csv
+analysis_outputs/final_project_numpy/*_split_assignments.csv
+analysis_outputs/final_project_numpy/*_test_predictions.csv
+
+# Generated document exports; keep markdown sources instead
+analysis_outputs/final_project_numpy/*.docx
+analysis_outputs/final_project_numpy/overleaf_project/
+analysis_outputs/final_project_numpy/overleaf_project_en/
